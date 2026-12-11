@@ -1,0 +1,6 @@
+sample file for documents linux
+kali 
+parrot
+centos
+amazon 
+debion
